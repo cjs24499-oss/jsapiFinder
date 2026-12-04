@@ -1,4 +1,4 @@
-# api_surface.py
+# jsapiFinder
 
 前端 JS 接口面测绘器。给一个入口 URL，或者一堆已经下载到本地的 JS，产出去重后的接口路径清单。
 
