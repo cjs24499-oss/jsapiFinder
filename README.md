@@ -1,4 +1,18 @@
+# jsapiFinder
 
+从 Web 前端产物中提取 API 路径的工具。输入一个站点入口地址，或一份本地 JS 目录，输出去重后的接口路径清单。
+
+单文件脚本，仅使用 Python 标准库。
+
+## 环境
+
+Python 3.6 及以上。无需安装依赖，直接运行。
+
+## 用法
+
+### 主动模式
+
+对目标发起 HTTP 请求，从入口页面开始递归下载被引用的 JS。使用前需确认目标在授权范围内。
 
 ```powershell
 python "tools\jsapiFinder.py" --url http://host:port/ --out out
